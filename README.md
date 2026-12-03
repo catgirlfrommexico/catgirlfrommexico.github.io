@@ -20,3 +20,4 @@ i also don't want to go to a mental hospital. please
 - [pros and cons (2026-04-12)](/pros-and-cons)
 - [back (2026-04-12)](/back)
 - [stuck in my mind (2026-05-23)](/stuck-in-my-mind)
+- [i miss my friends (2026-12-3](/imissmyfriends)
